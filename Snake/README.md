@@ -11,7 +11,7 @@ The following components are required to assemble the playing field:
 |Button 4PIN|Restart game|
 |Buzzer (Passive)|Sounds|
 |2.8`` TFT 320xRGBx240|Display for image|
-
+---
 #### Connection diagrams for each component
 
 - 2.8`` TFT 320xRGBx240
@@ -64,7 +64,7 @@ The following components are required to assemble the playing field:
 |Кнопка 4PIN|Рестарт игры|
 |Зуммер (Пассивный)|Звуки|
 |2.8`` TFT 320xRGBx240|Дисплей для изображения|
-
+---
 #### Схемы подключения для каждого компонента
 
 - 2.8`` TFT 320xRGBx240
