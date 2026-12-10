@@ -62,7 +62,7 @@ void resetGame() {
   snx[1] = 6; sny[1] = 10; //предхвостье
   snx[2] = 7; sny[2] = 10; //голова
   dir = 3; //направление змейки
-  reqDir = -1;
+  reqDir = -1; //переменная запроса направления
   score = 0;
   gameOver = false;
   started = false;
@@ -98,7 +98,7 @@ void showText(const char* msg) {
 }
 
 void moveSnake() {
-  if (reqDir >= 0) {
+  if (reqDir >= 0) { //проверка на "наличие" запроса на смену направления, чтобы запретить разворот на 180 градусов
     dir = reqDir;
     reqDir = -1;
   }
@@ -171,10 +171,10 @@ void loop() {
 
   if (maxAxis > 150) {
     if (!started) started = true;
-    if (ax > ay) {
+    if (ax > ay) { //запрос на смену направления по горизонтали
       if (vx > 0 && dir != 2) reqDir = 3;
       else if (vx < 0 && dir != 3) reqDir = 2;
-    } else {
+    } else { //запрос на смену направления по вертикали
       if (vy > 0 && dir != 0) reqDir = 1;
       else if (vy < 0 && dir != 1) reqDir = 0;
     }
