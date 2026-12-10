@@ -7,7 +7,7 @@ The following components are required to assemble the playing field:
 |Component|Purpose|
 |:-|:-|
 |Arduino UNO|Main plate|
-|Joystick|Control of Snake, pause|
+|Analog joystick|Control of Snake, pause|
 |Button 4PIN|Restart game|
 |Buzzer (Passive)|Sounds|
 |2.8`` TFT 320xRGBx240|Display for image|
