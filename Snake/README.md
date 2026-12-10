@@ -7,7 +7,7 @@ The following components are required to assemble the playing field:
 |Component|Purpose|
 |:-|:-|
 |Arduino UNO|Main plate|
-|Joystick KY-032|Control of Snake, pause|
+|Joystick|Control of Snake, pause|
 |Button 4PIN|Restart game|
 |Buzzer (Passive)|Sounds|
 |2.8`` TFT 320xRGBx240|Display for image|
@@ -29,7 +29,7 @@ The following components are required to assemble the playing field:
 |LED|3.3V|Screen backlight|
 |T_CS|3.3V|Disables the touch controller|
 
-- Analog joystick KY-032
+- Analog joystick
 
 |Joystick pin|Arduino UNO pin|Purpose|
 |:-|:-|:-|
@@ -60,7 +60,7 @@ The following components are required to assemble the playing field:
 |Компонент|Назначение|
 |:-|:-|
 |Arduino UNO|Основная плата|
-|Джойстик KY-032|Управление змейкой, пауза|
+|Джойстик|Управление змейкой, пауза|
 |Кнопка 4PIN|Рестарт игры|
 |Зуммер (Пассивный)|Звуки|
 |2.8`` TFT 320xRGBx240|Дисплей для изображения|
@@ -82,7 +82,7 @@ The following components are required to assemble the playing field:
 |LED|3.3V|Подсветка экрана|
 |T_CS|3.3V|Отключает тач-контроллер|
 
-- Аналоговый джойстик KY-032
+- Аналоговый джойстик
 
 |Пин джойстика|Пин Arduino UNO|Назначение|
 |:-|:-|:-|
