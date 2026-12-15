@@ -7,6 +7,7 @@ The following components are required to assemble the playing field:
 |Component|Purpose|
 |:-|:-|
 |Arduino UNO|Main plate|
+|Breadboard|Connection board|
 |Analog joystick|Control of Snake, pause|
 |Button 4PIN|Restart game|
 |Buzzer (Passive)|Sounds|
@@ -60,6 +61,7 @@ The following components are required to assemble the playing field:
 |Компонент|Назначение|
 |:-|:-|
 |Arduino UNO|Основная плата|
+|Макетная плата|Плата для соединений|
 |Аналоговый джойстик|Управление змейкой, пауза|
 |Кнопка 4PIN|Рестарт игры|
 |Зуммер (Пассивный)|Звуки|
